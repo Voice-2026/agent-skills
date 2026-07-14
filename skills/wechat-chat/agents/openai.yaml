@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信聊天"
+  short_description: "通过通用微信后端安全连接、读取会话并发送消息或文件，适用于多种 Agent"
+  default_prompt: "Use $wechat-chat to check the WeChat bridge status and help me send a confirmed message."
